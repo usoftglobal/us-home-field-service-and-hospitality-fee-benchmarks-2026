@@ -1,0 +1,13 @@
+slug,name,category,transparency,transparency_label,hq_country,native_currency,eu_native,official_url,pricing_url,canonical_url
+hospitable,Hospitable,pms,B,Published + Direct % Fee,US,USD,False,https://hospitable.com,https://hospitable.com/pricing/,https://stayfeemath.com/
+lodgify,Lodgify,pms,B,Published + 1% Payment Fee,ES,USD,True,https://www.lodgify.com,https://www.lodgify.com/pricing/,https://stayfeemath.com/
+ownerrez,OwnerRez,pms,B,Published Modular Add-Ons,US,USD,False,https://www.ownerrez.com,https://www.ownerrez.com/pricing,https://stayfeemath.com/
+guesty,Guesty,pms,BC,Lite Published / Pro Quote,US,USD,False,https://www.guesty.com,https://www.guesty.com/pricing/,https://stayfeemath.com/
+hostaway,Hostaway,pms,C,Estimated Quote Range,US,USD,False,https://www.hostaway.com,https://www.hostaway.com/pricing/,https://stayfeemath.com/
+smoobu,Smoobu,pms,B,Published EUR + Flex 0.9% Trap,DE,EUR,True,https://www.smoobu.com,https://www.smoobu.com/en/pricing/,https://stayfeemath.com/
+uplisting,Uplisting,pms,B,Published GBP + Floor Minimums,UK,GBP,True,https://www.uplisting.io,https://www.uplisting.io/pricing,https://stayfeemath.com/
+beds24,Beds24,pms,A,Full Modular EUR Rate Card,DE,EUR,True,https://beds24.com,https://beds24.com/pricing.html,https://stayfeemath.com/
+avantio,Avantio,pms,C,Agency Floor Quote (€295/mo),ES,EUR,True,https://www.avantio.com,https://www.avantio.com/pricing/,https://stayfeemath.com/
+hostfully,Hostfully,pms,B,Published + Growth 1.85% Stack,US,USD,False,https://www.hostfully.com,https://www.hostfully.com/pricing/,https://stayfeemath.com/
+igms,iGMS,pms,A,Published Flex/Pro Tiers,CA,USD,False,https://www.igms.com,https://www.igms.com/pricing/,https://stayfeemath.com/
+pricelabs,PriceLabs,dynamic_pricing,A,Published Flat Tier or 1% Rev,US,USD,False,https://hello.pricelabs.co,https://hello.pricelabs.co/pricing/,https://stayfeemath.com/

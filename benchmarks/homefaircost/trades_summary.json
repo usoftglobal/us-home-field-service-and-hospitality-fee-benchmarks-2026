@@ -1,0 +1,136 @@
+{
+  "dataset_key": "us_home_trade_state_wages",
+  "survey_period": "May 2025",
+  "wage_basis": "BLS OEWS W-2 employee wages, cross-industry, all ownerships (excludes contractor overhead, insurance, vehicles and profit)",
+  "trade_count": 7,
+  "cell_count": 356,
+  "canonicalCalculator": "https://homefaircost.com/",
+  "trades": [
+    {
+      "slug": "roofers",
+      "title": "Roofers",
+      "soc_code": "47-2181",
+      "bls_title": "Roofers",
+      "burden_multiplier": 2.8,
+      "national": {
+        "a_mean": 58140,
+        "a_median": 55440,
+        "emp": 135490,
+        "h_mean": 27.95,
+        "h_median": 26.65,
+        "h_p10": 18.01,
+        "h_p25": 22.24,
+        "h_p75": 31.44,
+        "h_p90": 39.29
+      }
+    },
+    {
+      "slug": "hvac",
+      "title": "HVAC Mechanics and Installers",
+      "soc_code": "49-9021",
+      "bls_title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+      "burden_multiplier": 3,
+      "national": {
+        "a_mean": 64780,
+        "a_median": 61010,
+        "emp": 409670,
+        "h_mean": 31.14,
+        "h_median": 29.33,
+        "h_p10": 19.25,
+        "h_p25": 23.25,
+        "h_p75": 37.05,
+        "h_p90": 45.78
+      }
+    },
+    {
+      "slug": "plumbers",
+      "title": "Plumbers, Pipefitters, and Steamfitters",
+      "soc_code": "47-2152",
+      "bls_title": "Plumbers, Pipefitters, and Steamfitters",
+      "burden_multiplier": 3,
+      "national": {
+        "a_mean": 72170,
+        "a_median": 63800,
+        "emp": 465840,
+        "h_mean": 34.7,
+        "h_median": 30.67,
+        "h_p10": 21.22,
+        "h_p25": 24.13,
+        "h_p75": 40.92,
+        "h_p90": 52.13
+      }
+    },
+    {
+      "slug": "electricians",
+      "title": "Electricians",
+      "soc_code": "47-2111",
+      "bls_title": "Electricians",
+      "burden_multiplier": 2.9,
+      "national": {
+        "a_mean": 71490,
+        "a_median": 63190,
+        "emp": 757220,
+        "h_mean": 34.37,
+        "h_median": 30.38,
+        "h_p10": 20.5,
+        "h_p25": 23.76,
+        "h_p75": 40.36,
+        "h_p90": 52.17
+      }
+    },
+    {
+      "slug": "carpenters",
+      "title": "Carpenters",
+      "soc_code": "47-2031",
+      "bls_title": "Carpenters",
+      "burden_multiplier": 2.6,
+      "national": {
+        "a_mean": 65630,
+        "a_median": 60580,
+        "emp": 670090,
+        "h_mean": 31.55,
+        "h_median": 29.12,
+        "h_p10": 19.43,
+        "h_p25": 23.32,
+        "h_p75": 36.94,
+        "h_p90": 48.03
+      }
+    },
+    {
+      "slug": "pest_control",
+      "title": "Pest Control Workers",
+      "soc_code": "37-2021",
+      "bls_title": "Pest Control Workers",
+      "burden_multiplier": 2.7,
+      "national": {
+        "a_mean": 46400,
+        "a_median": 45250,
+        "emp": 102620,
+        "h_mean": 22.31,
+        "h_median": 21.75,
+        "h_p10": 16.67,
+        "h_p25": 18,
+        "h_p75": 23.85,
+        "h_p90": 29.75
+      }
+    },
+    {
+      "slug": "landscaping",
+      "title": "Landscaping and Groundskeeping Workers",
+      "soc_code": "37-3011",
+      "bls_title": "Landscaping and Groundskeeping Workers",
+      "burden_multiplier": 2.6,
+      "national": {
+        "a_mean": 42290,
+        "a_median": 39150,
+        "emp": 952640,
+        "h_mean": 20.33,
+        "h_median": 18.82,
+        "h_p10": 14.98,
+        "h_p25": 17.4,
+        "h_p75": 22.52,
+        "h_p90": 27.28
+      }
+    }
+  ]
+}

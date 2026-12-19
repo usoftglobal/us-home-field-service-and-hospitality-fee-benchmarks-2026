@@ -1,0 +1,357 @@
+trade_slug,trade_title,soc_code,burden_multiplier,state_code,fips,hourly_mean_usd,hourly_median_usd,hourly_pct25_usd,hourly_pct75_usd,annual_median_usd,employment,index_vs_us,canonical_url
+roofers,Roofers,47-2181,2.8,AK,02,32.91,32.09,27.31,38.75,66750,310,1.204,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,AL,01,23.01,21.96,20.36,25.64,45670,1010,0.824,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,AR,05,22.01,22.82,17.87,24.62,47470,950,0.856,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,AZ,04,24.33,22.76,19.16,28.43,47340,3420,0.854,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,CA,06,32.41,30.58,28.57,36.27,63600,21190,1.147,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,CO,08,27.01,24.88,22.93,29.4,51750,3340,0.934,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,CT,09,32.93,29.84,24.8,44.93,62070,790,1.12,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,DC,11,33.05,29.69,23.37,48.83,61750,100,1.114,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,DE,10,26.58,28.58,20.4,30.59,59440,230,1.072,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,FL,12,23.49,22.88,18.29,27.72,47590,23550,0.859,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,GA,13,23.29,22.57,18.69,26.36,46940,2160,0.847,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,HI,15,29.53,28.64,22.96,35.43,59580,1110,1.075,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,IA,19,25.04,23.39,22.31,29.5,48660,930,0.878,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,ID,16,26.11,27.78,19.92,30.57,57790,1190,1.042,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,IL,17,37.33,37.45,27.81,49.54,77900,5300,1.405,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,IN,18,28.75,27.88,21.79,36.64,57980,2980,1.046,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,KS,20,25.66,22.69,21.23,29.48,47190,900,0.851,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,KY,21,24.37,22.57,21.23,28.65,46940,1080,0.847,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,LA,22,25.38,23.44,18.74,27.02,48760,760,0.88,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MA,25,35.09,34.98,28.78,39.95,72750,1950,1.313,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MD,24,29.63,28.89,23.2,36.08,60090,2050,1.084,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,ME,23,25.82,24.1,22.63,28.4,50120,610,0.904,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MI,26,29.54,28.62,23.02,37.56,59530,3090,1.074,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MN,27,35.06,35.81,26.76,44.05,74490,1890,1.344,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MO,29,27.08,23.35,20.55,31.11,48570,2050,0.876,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MS,28,21.77,21.61,17.53,23.56,44940,480,0.811,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,MT,30,27.41,28.38,23.17,31.09,59030,370,1.065,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NC,37,24.06,23.56,21.61,27.18,49010,3060,0.884,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,ND,38,29.11,28.72,23.08,34.68,59740,290,1.078,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NE,31,23.04,22.34,19.03,26.75,46460,1730,0.838,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NH,33,30.69,28.76,23.4,34.8,59830,270,1.079,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NJ,34,35.76,36.83,23.88,47.96,76600,1860,1.382,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NM,35,23.07,21.78,18.49,26.94,45300,1160,0.817,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NV,32,27.62,24.56,23.32,31.07,51090,2120,0.922,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,NY,36,33.34,31.74,28.11,37.23,66020,4570,1.191,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,OH,39,26.76,23.74,22.14,30.4,49390,4610,0.891,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,OK,40,23.61,21,18.4,26.74,43680,1260,0.788,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,OR,41,29.57,28.35,23.42,33.22,58970,3430,1.064,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,PA,42,27.15,26.79,22.75,29.98,55710,3830,1.005,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,RI,44,30.57,29.63,23.72,36.81,61630,360,1.112,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,SC,45,24.13,22,18.26,25.37,45760,850,0.826,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,SD,46,22.59,22.94,18.04,27.53,47710,400,0.861,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,TN,47,22.47,21.97,18.33,23.53,45690,2110,0.824,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,TX,48,22.69,22.13,18,25.78,46030,5740,0.83,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,UT,49,24.8,23.4,21.39,29.93,48680,2710,0.878,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,VA,51,24.77,23.28,22,27.69,48420,2070,0.874,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,VT,50,27.08,28.39,23.44,29.38,59040,210,1.065,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,WA,53,33.11,29.16,25.15,38.21,60640,5890,1.094,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,WI,55,27.91,28.54,23.01,31.41,59370,2400,1.071,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,WV,54,24.56,24.6,17.44,32.09,51170,440,0.923,https://homefaircost.com/
+roofers,Roofers,47-2181,2.8,WY,56,23.89,21.95,18.23,29.14,45650,330,0.824,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,AK,02,38.53,37.23,28.22,49.12,77430,610,1.269,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,AL,01,24.67,23.26,19.39,28.86,48370,8260,0.793,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,AR,05,24.59,23.13,20.59,28.73,48110,4960,0.789,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,AZ,04,29.28,28.56,22.68,35.49,59400,10860,0.974,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,CA,06,36.24,34.88,28.02,43.65,72560,35130,1.189,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,CO,08,34.29,31.35,27.91,39.43,65200,8940,1.069,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,CT,09,35.38,36.83,29.02,41.66,76610,3800,1.256,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,DC,11,40.83,40.57,37.37,49.01,84390,400,1.383,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,DE,10,31.8,29.96,25.51,36.89,62320,1730,1.021,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,FL,12,27.55,27.24,22.51,30.59,56670,39160,0.929,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,GA,13,27.44,27.11,22.24,31.82,56390,12290,0.924,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,HI,15,32.24,31.47,26.75,37.11,65450,1300,1.073,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,IA,19,30.35,29.17,23.34,36.51,60680,3840,0.995,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,ID,16,28.85,27.04,22.71,32.23,56240,4550,0.922,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,IL,17,37.29,37.21,28.94,46.17,77410,9740,1.269,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,IN,18,31.3,29.05,23.33,38.09,60430,8530,0.99,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,KS,20,29.55,29.07,23.57,35.02,60460,3770,0.991,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,KY,21,28.3,28.18,22.97,32.47,58620,5100,0.961,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,LA,22,27.35,28.2,21.62,31.73,58650,5380,0.961,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MA,25,37.38,37.16,29.36,45.71,77300,8200,1.267,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MD,24,35.49,33.67,27.06,46.05,70020,8560,1.148,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,ME,23,31.39,30.37,27.52,36.98,63170,2250,1.035,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MI,26,31.01,29.26,23.09,37.4,60850,12590,0.998,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MN,27,35.57,36.71,28.3,41.92,76350,4200,1.252,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MO,29,30.01,28.82,22.61,35.87,59950,7220,0.983,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MS,28,25.49,23.41,19.05,29.51,48680,2700,0.798,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,MT,30,29.94,29.26,23.15,36.44,60850,1230,0.998,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NC,37,27.6,27.53,22.52,30.92,57260,15230,0.939,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,ND,38,33.66,35.81,27.29,37.94,74490,970,1.221,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NE,31,29.35,28.77,22.96,35.66,59850,3020,0.981,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NH,33,34.37,35.51,28.63,38.51,73850,2560,1.211,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NJ,34,37.3,35.79,27.26,46.59,74450,10330,1.22,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NM,35,26.6,24.17,21.71,30.24,50270,1950,0.824,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NV,32,30.46,29.09,23.26,36.82,60510,4170,0.992,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,NY,36,35.94,35.78,28.71,42.37,74430,24430,1.22,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,OH,39,31.73,30.06,23.27,37.59,62510,14150,1.025,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,OK,40,27.71,27.67,21.25,34.67,57560,5650,0.943,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,OR,41,32.9,30.26,27.09,37.93,62940,3980,1.032,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,PA,42,31.19,30,24.44,35.88,62400,15880,1.023,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,RI,44,33.55,32.39,23.44,39.23,67370,1450,1.104,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,SC,45,27.14,27.22,22.39,30.28,56610,6920,0.928,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,SD,46,29.37,29.51,24.75,31.7,61390,1610,1.006,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,TN,47,27.79,26.68,22.59,31.53,55490,9740,0.91,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,TX,48,28.43,27.77,22.5,33.59,57760,34730,0.947,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,UT,49,28.85,28.24,22.75,34.6,58730,5580,0.963,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,VA,51,29.42,28.72,23.03,35.31,59730,14690,0.979,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,VT,50,32.24,29.88,28.27,36.13,62150,970,1.019,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,WA,53,37.91,36.38,28.93,45.18,75660,7370,1.24,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,WI,55,32.41,29.67,24.44,38.03,61710,6630,1.012,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,WV,54,24.85,23.49,18.46,29.23,48850,1690,0.801,https://homefaircost.com/
+hvac,HVAC Mechanics and Installers,49-9021,3,WY,56,26.81,26.3,21.42,29.11,54700,690,0.897,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,AK,02,43.49,45.15,35.4,49.44,93920,1200,1.472,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,AL,01,27.77,28.21,22.63,31.12,58670,6950,0.92,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,AR,05,24.35,23.39,18.82,29.12,48660,3370,0.763,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,AZ,04,32.66,29.84,23.84,38.27,62070,11810,0.973,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,CA,06,39.58,35.01,28.36,48.17,72830,47660,1.142,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,CO,08,33.22,30.4,25.18,37.86,63240,10080,0.991,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,CT,09,36.25,37.16,27.68,45.4,77280,5410,1.212,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,DC,11,43.85,48.57,35.88,55,101020,1010,1.584,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,DE,10,32.75,31.11,24.93,37.42,64720,1590,1.014,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,FL,12,26.94,25.44,22.7,30.2,52910,29260,0.829,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,GA,13,27.99,27.5,21.7,33,57200,8930,0.897,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,HI,15,39.81,37.53,29.6,47.09,78060,2500,1.224,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,IA,19,33.67,30.72,24.95,41.02,63890,5730,1.002,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,ID,16,28.1,25.18,22.21,33.48,52380,3090,0.821,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,IL,17,44.91,48.05,34.65,57.72,99950,16750,1.567,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,IN,18,36.37,36.69,27.89,46.52,76320,11280,1.196,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,KS,20,34.33,31.36,23.67,40.8,65220,4590,1.022,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,KY,21,33.11,30.84,24.04,40.79,64160,6360,1.006,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,LA,22,30.11,30.62,24.4,35.99,63680,8360,0.998,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MA,25,43.46,45.14,29.74,52.13,93880,13460,1.472,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MD,24,35.34,31.44,26.34,45.62,65400,11420,1.025,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,ME,23,32,30.77,29.47,36.41,64000,2710,1.003,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MI,26,37.14,38.56,27.93,45.86,80190,14120,1.257,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MN,27,41.68,45.39,29.4,52.29,94410,10720,1.48,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MO,29,36.06,32.11,24.35,48.19,66790,8310,1.047,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MS,28,27.25,26.67,19.72,30.31,55480,3360,0.87,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,MT,30,37.59,38.44,29.32,45.37,79960,1860,1.253,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NC,37,27.27,27.44,22.38,30.43,57080,14510,0.895,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,ND,38,31.81,30.56,23.92,36.95,63560,1620,0.996,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NE,31,31.59,29.31,23.21,39.38,60970,4110,0.956,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NH,33,31.84,32.12,25.29,37.06,66810,1950,1.047,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NJ,34,44.51,37.61,29.72,51.36,78240,8750,1.226,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NM,35,29.71,29.54,21.72,37.6,61440,2830,0.963,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NV,32,34.38,29.62,23.34,43.05,61610,5370,0.966,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,NY,36,40.29,37.26,28.83,48.67,77490,23210,1.215,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,OH,39,33.51,30.45,24.06,40.51,63330,16390,0.993,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,OK,40,28.35,27.87,21.78,35.69,57970,6050,0.909,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,OR,41,47.33,46.66,36.02,60.77,97050,5370,1.521,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,PA,42,37.05,32.73,27.83,44.15,68080,13620,1.067,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,RI,44,39.23,36.77,28.24,51.61,76470,1820,1.199,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,SC,45,26.87,25.93,22.31,30.77,53940,5770,0.845,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,SD,46,26.7,24.82,22.18,29.83,51620,1760,0.809,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,TN,47,29.09,28.17,22.72,35.32,58600,9270,0.918,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,TX,48,29.22,28.77,22.78,35.63,59840,44090,0.938,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,UT,49,30.87,29.76,23.62,37.23,61900,7030,0.97,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,VA,51,29.16,29.07,23.72,34.51,60470,13780,0.948,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,VT,50,33.16,29.89,26.99,39.54,62170,980,0.975,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,WA,53,42.69,38.96,28.86,51.64,81030,12470,1.27,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,WI,55,40.73,39.04,29.53,49.79,81210,10210,1.273,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,WV,54,28.26,27.39,21.16,35.44,56980,1830,0.893,https://homefaircost.com/
+plumbers,"Plumbers, Pipefitters, and Steamfitters",47-2152,3,WY,56,29.76,30.01,23.25,35,62410,1140,0.978,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,AK,02,43.29,43,32.11,50.75,89440,1870,1.415,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,AL,01,27.65,26.78,22.17,30.98,55690,10900,0.882,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,AR,05,25.71,23.59,18.54,29.99,49070,7500,0.776,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,AZ,04,30.88,29.36,23.25,37.05,61060,21140,0.966,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,CA,06,41.28,36.62,28.5,49.52,76160,73310,1.205,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,CO,08,31.88,29.92,23.5,37.73,62230,17010,0.985,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,CT,09,37.21,37.28,27.91,45.71,77540,7710,1.227,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,DC,11,42.72,37.97,29.44,58.68,78970,2440,1.25,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,DE,10,34.02,30.63,23.1,43.52,63700,2260,1.008,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,FL,12,27.72,27.52,22.91,29.76,57250,49700,0.906,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,GA,13,29.37,28.04,22.43,36.77,58320,21650,0.923,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,HI,15,44.65,46.38,33.88,58.05,96460,3070,1.527,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,IA,19,30.38,29.26,22.31,38.45,60860,10310,0.963,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,ID,16,32.02,30.29,23.26,39.44,63000,5690,0.997,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,IL,17,44.34,47.87,35.35,56.47,99560,23120,1.576,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,IN,18,34.05,32.93,24.04,43.89,68490,19020,1.084,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,KS,20,33.27,31.66,24.67,38.73,65860,6350,1.042,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,KY,21,29.52,28.71,22.37,37.46,59720,11030,0.945,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,LA,22,29.98,29.59,23.51,35.02,61540,10550,0.974,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MA,25,39.21,38.18,27.82,48.31,79420,17810,1.257,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MD,24,36.28,35.33,27.73,46.16,73490,13690,1.163,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,ME,23,37.14,36.24,30.25,40.57,75380,3780,1.193,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MI,26,35.5,36.67,24.21,44.38,76270,23530,1.207,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MN,27,38.86,37.58,28.09,48.76,78160,14350,1.237,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MO,29,34.77,31.45,23.95,45.08,65410,12780,1.035,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MS,28,27.88,29.26,22.77,30.64,60860,6610,0.963,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,MT,30,34.58,36.9,29.04,39.14,76760,2750,1.215,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NC,37,27.33,27.31,22.63,29.77,56800,21640,0.899,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,ND,38,33.87,31.59,27.36,38.71,65710,3570,1.04,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NE,31,30.75,29.24,23.14,38.04,60820,6440,0.962,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NH,33,31.63,30.21,23.28,37.68,62840,3330,0.994,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NJ,34,41.68,37.14,30,58.23,77250,13520,1.223,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NM,35,28.66,28.07,22.46,35.28,58390,5020,0.924,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NV,32,36.4,35.37,23.52,46.42,73570,8350,1.164,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,NY,36,40.8,37.86,29.08,51.16,78750,40130,1.246,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,OH,39,33.09,31.11,24.1,38.7,64700,28950,1.024,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,OK,40,30.49,29.33,22.9,36.78,61010,8500,0.965,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,OR,41,47.96,48.71,38.03,58.5,101310,10590,1.603,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,PA,42,36.43,32.5,26.51,45.92,67600,22730,1.07,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,RI,44,35.65,35.62,28.08,46.01,74090,2420,1.172,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,SC,45,28.38,28.24,23.03,31.82,58740,8010,0.93,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,SD,46,29.8,29.51,23.87,34.83,61390,2980,0.971,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,TN,47,30.55,29.37,23.26,36.57,61090,17070,0.967,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,TX,48,28.5,28.16,22.44,34.2,58570,76770,0.927,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,UT,49,31.39,29.81,23.25,38.13,62000,11450,0.981,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,VA,51,32.62,30.24,23.76,37.59,62900,23630,0.995,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,VT,50,35.27,30.49,27.54,38.65,63430,1270,1.004,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,WA,53,45.42,45.78,32.04,58.43,95220,19380,1.507,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,WI,55,35.49,36.8,26.84,45.09,76540,14310,1.211,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,WV,54,32.61,31.16,23.37,40.35,64810,4290,1.026,https://homefaircost.com/
+electricians,Electricians,47-2111,2.9,WY,56,35.99,36.59,28.69,41.33,76120,2960,1.204,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,AK,02,38.68,35.51,28.74,45.26,73860,2560,1.219,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,AL,01,23.79,23.18,19.43,27.11,48220,5560,0.796,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,AR,05,24.69,22.96,19.93,27.65,47760,4030,0.788,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,AZ,04,28.36,28.17,23.02,33.57,58580,16230,0.967,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,CA,06,37.89,36.5,28.72,46.07,75920,100750,1.253,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,CO,08,31.82,30.21,24.97,35.78,62830,12740,1.037,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,CT,09,33.02,30.8,27.66,38.86,64060,5160,1.058,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,DC,11,31.73,29.67,27.48,36.18,61710,1540,1.019,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,DE,10,30.14,28.46,23.35,36.24,59200,2250,0.977,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,FL,12,25.27,23.98,21.41,28.79,49870,39300,0.823,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,GA,13,24.18,23.72,20.29,28,49350,9190,0.815,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,HI,15,42.06,41,31.91,53.36,85280,4810,1.408,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,IA,19,27.71,27.75,22.91,31.69,57710,5770,0.953,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,ID,16,26.96,25,21.76,30.25,52000,8380,0.859,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,IL,17,38.62,37.98,27,51.42,79000,19570,1.304,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,IN,18,31.22,30.23,24.01,36.95,62870,15240,1.038,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,KS,20,28.59,27.39,22.99,32.08,56960,5210,0.941,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,KY,21,26.36,25.33,22.09,29.45,52680,8540,0.87,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,LA,22,24.81,24,21.03,28.72,49920,8990,0.824,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MA,25,38.31,36.16,29.21,46.88,75200,18540,1.242,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MD,24,33.19,30.27,25.11,36.93,62960,9770,1.039,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,ME,23,30.44,29.88,25.46,35,62160,5170,1.026,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MI,26,29.88,29.66,23.8,35.09,61680,18590,1.019,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MN,27,33.81,31.22,26.56,40.58,64930,14930,1.072,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MO,29,31.25,29.25,22.85,38.74,60840,14410,1.004,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MS,28,23.69,23.39,18.47,25.23,48650,2950,0.803,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,MT,30,28.68,28.28,23.84,32.47,58820,4030,0.971,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NC,37,24.28,23.61,20.27,28.27,49100,13480,0.811,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,ND,38,27.88,27.83,23.47,30.55,57890,2360,0.956,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NE,31,26.43,24.19,21.77,30.09,50320,5710,0.831,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NH,33,30.82,29.42,24.12,35.46,61200,3760,1.01,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NJ,34,34.61,30.77,24.63,38.67,64010,14230,1.057,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NM,35,27.61,28.71,22.67,30.44,59720,3630,0.986,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NV,32,33.29,29.99,24.25,39.13,62380,12700,1.03,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,NY,36,36.52,34.77,27.56,43.18,72330,40630,1.194,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,OH,39,30.09,29.24,23.42,36.47,60810,18450,1.004,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,OK,40,23.85,22.55,19.37,25.72,46910,3820,0.774,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,OR,41,34.08,30.23,24.26,44.89,62870,15110,1.038,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,PA,42,30.39,28.54,23.01,35.92,59370,30630,0.98,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,RI,44,30.92,29.25,25.14,36.42,60840,2580,1.004,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,SC,45,26.61,24.36,20.97,30.1,50670,6950,0.837,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,SD,46,24.68,23.14,20.29,28.87,48140,4560,0.795,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,TN,47,25.96,24.44,22.36,28.8,50830,8200,0.839,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,TX,48,24.51,23.51,21.48,27.78,48900,33540,0.807,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,UT,49,26.62,25.17,22.04,30.2,52360,15220,0.864,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,VA,51,26.63,26.77,22.34,29.49,55690,20460,0.919,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,VT,50,29.81,30,25.12,30.97,62400,3080,1.03,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,WA,53,38.06,35.67,29.15,44.55,74190,26960,1.225,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,WI,55,31.39,29.65,23.92,38.13,61660,13880,1.018,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,WV,54,24.3,23.42,18.36,28.94,48710,3670,0.804,https://homefaircost.com/
+carpenters,Carpenters,47-2031,2.6,WY,56,28.53,27.33,23.44,29.79,56850,2260,0.939,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,AK,02,25.33,22.55,21.19,28.02,46900,40,1.037,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,AL,01,19.82,18.47,17.77,21.07,38410,2540,0.849,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,AR,05,19.86,18.13,16.68,22.5,37710,1030,0.834,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,AZ,04,22.9,21.36,18.36,24.31,44430,3200,0.982,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,CA,06,24.21,22.69,20.01,27.35,47190,,1.043,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,CO,08,25.85,23.39,22.25,29.05,48650,970,1.075,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,CT,09,23.92,23.56,22.67,24.09,49010,880,1.083,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,DE,10,23.14,21.78,16.83,29.19,45300,300,1.001,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,FL,12,22.15,21.31,17.58,23.78,44320,12400,0.98,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,GA,13,20.69,18.2,17.11,22.56,37860,5770,0.837,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,HI,15,24.47,23.35,21.26,27.93,48570,740,1.074,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,IA,19,21.26,21.78,17.91,23.39,45290,540,1.001,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,ID,16,20.22,19.34,18.43,22.14,40220,620,0.889,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,IL,17,22.84,22.33,18.44,23.73,46450,2470,1.027,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,IN,18,21.53,18.56,17.52,23.27,38600,1670,0.853,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,KS,20,20.11,18.6,17.33,22.79,38690,760,0.855,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,KY,21,20.92,20.34,17.69,22.54,42310,1030,0.935,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,LA,22,20.8,21.43,17.14,23.3,44570,1930,0.985,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MA,25,23.57,21.9,20.15,28.59,45560,1900,1.007,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MD,24,24.31,22.77,20.61,27.15,47360,1670,1.047,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,ME,23,24.44,23.24,22.83,27.21,48340,320,1.069,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MI,26,22.61,21.38,19.74,22.6,44470,1460,0.983,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MN,27,21.96,20.02,17.68,28.81,41640,670,0.92,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MO,29,20.58,20.53,17.94,22.35,42690,1440,0.944,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MS,28,19.73,17.89,15.39,22.43,37200,960,0.823,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,MT,30,21.6,20.06,18.84,22.71,41730,100,0.922,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NC,37,21.89,21.51,17.73,23.33,44740,4870,0.989,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,ND,38,25.32,23.09,22.44,29.34,48020,120,1.062,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NE,31,21.71,18.73,16.61,27.54,38960,460,0.861,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NH,33,24.42,23.08,21.91,24.59,48000,260,1.061,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NJ,34,24.9,23.45,22.38,28.15,48780,2270,1.078,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NM,35,19.72,17.82,16.61,20.12,37070,320,0.819,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NV,32,26.02,23.67,18.89,29.1,49240,790,1.088,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,NY,36,25.72,23.33,22.04,28.83,48530,4220,1.073,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,OH,39,21.23,19.28,17.93,22.41,40110,2170,0.886,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,OK,40,20.55,18.77,17.07,22.9,39050,1310,0.863,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,OR,41,23.65,22.39,21.29,23.69,46570,740,1.029,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,PA,42,22.11,21.98,18.84,23,45720,2260,1.011,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,RI,44,23.76,21.65,20.26,27.24,45030,270,0.995,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,SC,45,21.53,20.73,17.88,23.15,43130,2660,0.953,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,SD,46,25.72,24,22.64,30.03,49920,190,1.103,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,TN,47,20.62,19.08,17.8,22.35,39690,3340,0.877,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,TX,48,19.9,18.11,17.1,21.69,37660,9470,0.833,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,UT,49,20.56,21.51,17.53,22.41,44740,1050,0.989,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,VA,51,23.01,22.09,18.6,24.01,45950,3040,1.016,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,VT,50,23.45,22.27,19.53,26.55,46320,80,1.024,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,WA,53,25.59,24.66,22.78,28.57,51300,1430,1.134,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,WI,55,22.19,21.81,18.3,23.14,45350,1060,1.003,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,WV,54,18.71,18.03,17.05,21.07,37510,460,0.829,https://homefaircost.com/
+pest_control,Pest Control Workers,37-2021,2.7,WY,56,21.91,21.4,17.59,23.34,44500,50,0.984,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,AK,02,22.73,22.93,18.49,23.62,47690,1080,1.218,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,AL,01,17.36,17.13,14.26,18.54,35630,12020,0.91,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,AR,05,17.34,17.2,14.49,18.76,35770,6610,0.914,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,AZ,04,19.98,18.71,17.92,21.69,38910,22450,0.994,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,CA,06,22.8,21.9,18.47,24.27,45560,106180,1.164,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,CO,08,22.52,22,19.2,23.5,45760,21990,1.169,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,CT,09,22.15,21.99,18.05,23.39,45740,13490,1.168,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,DC,11,24.62,23.46,22.83,26.8,48790,800,1.247,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,DE,10,19.08,17.96,17.45,21.62,37350,4130,0.954,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,FL,12,18.8,17.84,17.03,20.99,37100,86040,0.948,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,GA,13,18.51,18.25,16.52,21.33,37970,25510,0.97,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,HI,15,21.6,22.08,18.14,24.25,45920,7040,1.173,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,IA,19,19.84,18.71,15.47,22.23,38920,8800,0.994,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,ID,16,20.58,20,17.79,22.78,41600,7980,1.063,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,IL,17,21.54,21.05,17.6,22.58,43790,34780,1.118,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,IN,18,19.24,18.3,16.93,22.16,38070,19260,0.972,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,KS,20,19.49,18.91,17.15,22.39,39330,9480,1.005,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,KY,21,18.34,17.63,15.02,21.31,36670,8920,0.937,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,LA,22,16.42,16.76,14.24,17.78,34870,8510,0.891,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MA,25,24.3,23.4,21.82,28.13,48670,22880,1.243,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MD,24,20.86,18.93,17.85,22.12,39380,17440,1.006,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,ME,23,21.7,22.1,18.3,23.25,45970,6410,1.174,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MI,26,19.49,18.33,17.18,22.25,38120,32330,0.974,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MN,27,22.21,22.41,17.77,24.19,46610,17610,1.191,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MO,29,19.56,18.52,17.22,21.78,38520,18310,0.984,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MS,28,16.12,15.21,13.54,17.99,31630,4940,0.808,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,MT,30,21.9,21.8,17.93,24.47,45350,4270,1.158,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NC,37,19.04,18.22,17.23,21.4,37910,32730,0.968,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,ND,38,21.04,19.61,17.23,24.22,40790,2100,1.042,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NE,31,20.36,18.82,17.61,22.84,39140,7280,1,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NH,33,21.98,21.58,18.39,24.27,44890,6050,1.147,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NJ,34,20.82,19.88,17.78,22.75,41360,30470,1.056,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NM,35,19.07,18.06,16.72,21.52,37560,5030,0.96,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NV,32,20.92,18.66,17.62,22.52,38820,9980,0.991,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,NY,36,21.93,21.56,18.05,23.33,44840,47600,1.146,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,OH,39,19.18,18.38,16.99,21.94,38220,34420,0.977,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,OK,40,17.43,17.2,15.01,19.29,35770,9280,0.914,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,OR,41,22.04,21.65,18.76,23.26,45040,11870,1.15,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,PA,42,19.95,18.99,17.26,22.4,39500,34850,1.009,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,RI,44,21.82,21.51,19,22.36,44730,4040,1.143,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,SC,45,18.04,17.65,15.39,20.5,36710,15600,0.938,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,SD,46,17.6,17.01,14.76,18.87,35370,2980,0.904,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,TN,47,18.56,17.8,16.75,20.98,37020,18250,0.946,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,TX,48,18.27,17.66,15.68,19.84,36740,63430,0.938,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,UT,49,20.58,19.59,17.91,22.51,40740,12850,1.041,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,VA,51,19.6,18.46,17.1,21.46,38410,25180,0.981,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,VT,50,22.76,22.23,20.01,23.79,46230,2700,1.181,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,WA,53,23.62,22.57,20.68,27.12,46950,22550,1.199,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,WI,55,20.55,19.82,17.35,22.81,41230,18970,1.053,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,WV,54,16.29,15.5,14.36,17.59,32240,3340,0.824,https://homefaircost.com/
+landscaping,Landscaping and Groundskeeping Workers,37-3011,2.6,WY,56,18.82,18.42,15.19,21.89,38310,1790,0.979,https://homefaircost.com/

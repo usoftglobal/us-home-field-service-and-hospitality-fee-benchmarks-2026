@@ -1,0 +1,8 @@
+region,label,vat_rate,eu_reverse_charge_eligible,note,canonical_url
+US,United States,0,False,SaaS sales tax varies by state; shown pre-tax.,https://stayfeemath.com/
+DE,Germany (19% MwSt),0.19,True,Cross-border EU B2B SaaS uses 0% Reverse Charge with a valid USt-IdNr.; German domestic vendors (Smoobu Berlin) charge 19% recoverable input VAT.,https://stayfeemath.com/
+FR,France (20% TVA),0.2,True,Valid French TVA intracommunautaire enables 0% Reverse Charge (autoliquidation) on cross-border EU B2B SaaS.,https://stayfeemath.com/
+ES,Spain (21% IVA),0.21,True,"Valid Spanish ROI/NIF-IVA enables 0% Reverse Charge on cross-border EU SaaS; domestic Spanish vendors (Lodgify Barcelona, Avantio Valencia) charge 21% deductible IVA.",https://stayfeemath.com/
+UK,United Kingdom (20% VAT),0.2,True,UK VAT-registered businesses apply reverse charge on overseas SaaS; domestic UK vendors (Uplisting) add 20% reclaimable VAT.,https://stayfeemath.com/
+CA,Canada (GST/HST),0,False,Federal GST (5%) or provincial HST shown pre-tax; registrants claim Input Tax Credits.,https://stayfeemath.com/
+AU,Australia (10% GST),0,False,ABN-registered hosts generally receive B2B GST exemption on overseas SaaS.,https://stayfeemath.com/

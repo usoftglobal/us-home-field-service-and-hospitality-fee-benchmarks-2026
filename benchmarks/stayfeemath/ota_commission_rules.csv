@@ -1,0 +1,13 @@
+rule_key,value,canonical_url
+airbnbHostOnlyPct,0.155,https://stayfeemath.com/
+airbnbLegacyHostPct,0.03,https://stayfeemath.com/
+airbnbLegacyGuestPct,0.142,https://stayfeemath.com/
+airbnbBreakevenMarkupMultiplier,1.1479289941,https://stayfeemath.com/
+airbnbUnadjustedNetDropPct,-0.1288659794,https://stayfeemath.com/
+vrboCommissionPct,0.12,https://stayfeemath.com/
+vrboLegacyAnnualSubUsd,699,https://stayfeemath.com/
+bookingComCommissionPct,0.15,https://stayfeemath.com/
+bookingComPaymentFeePct,0.015,https://stayfeemath.com/
+stripeCardPct,0.029,https://stayfeemath.com/
+stripeCardFixedUsd,0.3,https://stayfeemath.com/
+effectiveRolloutNote,"Airbnb mandatory 15.5% Host-Only Fee rolled out Oct 27, 2025 for US/CA PMS-connected listings and expanded globally across EEA in 2026 (16% in Brazil/Mexico).",https://stayfeemath.com/

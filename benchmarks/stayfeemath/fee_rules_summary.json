@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-14",
+  "vendorCount": 12,
+  "otaRulesCount": 12,
+  "vatRulesCount": 7,
+  "canonicalCalculator": "https://stayfeemath.com/",
+  "vatRules": {
+    "US": {
+      "region": "US",
+      "label": "United States",
+      "flag": "us",
+      "vatRate": 0,
+      "euReverseChargeEligible": false,
+      "note": "SaaS sales tax varies by state; shown pre-tax."
+    },
+    "DE": {
+      "region": "DE",
+      "label": "Germany (19% MwSt)",
+      "flag": "de",
+      "vatRate": 0.19,
+      "euReverseChargeEligible": true,
+      "note": "Cross-border EU B2B SaaS uses 0% Reverse Charge with a valid USt-IdNr.; German domestic vendors (Smoobu Berlin) charge 19% recoverable input VAT."
+    },
+    "FR": {
+      "region": "FR",
+      "label": "France (20% TVA)",
+      "flag": "fr",
+      "vatRate": 0.2,
+      "euReverseChargeEligible": true,
+      "note": "Valid French TVA intracommunautaire enables 0% Reverse Charge (autoliquidation) on cross-border EU B2B SaaS."
+    },
+    "ES": {
+      "region": "ES",
+      "label": "Spain (21% IVA)",
+      "flag": "es",
+      "vatRate": 0.21,
+      "euReverseChargeEligible": true,
+      "note": "Valid Spanish ROI/NIF-IVA enables 0% Reverse Charge on cross-border EU SaaS; domestic Spanish vendors (Lodgify Barcelona, Avantio Valencia) charge 21% deductible IVA."
+    },
+    "UK": {
+      "region": "UK",
+      "label": "United Kingdom (20% VAT)",
+      "flag": "gb",
+      "vatRate": 0.2,
+      "euReverseChargeEligible": true,
+      "note": "UK VAT-registered businesses apply reverse charge on overseas SaaS; domestic UK vendors (Uplisting) add 20% reclaimable VAT."
+    },
+    "CA": {
+      "region": "CA",
+      "label": "Canada (GST/HST)",
+      "flag": "ca",
+      "vatRate": 0,
+      "euReverseChargeEligible": false,
+      "note": "Federal GST (5%) or provincial HST shown pre-tax; registrants claim Input Tax Credits."
+    },
+    "AU": {
+      "region": "AU",
+      "label": "Australia (10% GST)",
+      "flag": "au",
+      "vatRate": 0,
+      "euReverseChargeEligible": false,
+      "note": "ABN-registered hosts generally receive B2B GST exemption on overseas SaaS."
+    }
+  }
+}
